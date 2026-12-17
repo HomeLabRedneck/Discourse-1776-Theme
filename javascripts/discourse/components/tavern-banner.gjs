@@ -4,13 +4,17 @@ import { defaultHomepage } from "discourse/lib/utilities";
 import { i18n } from "discourse-i18n";
 import TavernSign from "./tavern-sign.gjs";
 
-// The welcome notice. Renders only on the site's default homepage route.
+// The theme's own welcome notice. Used only when Discourse's built-in welcome
+// banner is switched off; when it is on, the theme dresses that banner instead
+// (see tavern-motto and tavern-banner-sign).
 export default class TavernBanner extends Component {
   @service router;
+  @service siteSettings;
 
   get shouldShow() {
     return (
       settings.show_welcome_banner &&
+      !this.siteSettings.enable_welcome_banner &&
       this.router.currentRouteName === `discovery.${defaultHomepage()}`
     );
   }
@@ -29,7 +33,7 @@ export default class TavernBanner extends Component {
             }}
           </div>
           <h1 class="tavern-banner__title">
-            {{i18n (themePrefix "banner.title_line_1")}}<br />
+            {{i18n (themePrefix "banner.title_line_1")}}
             <em>{{i18n (themePrefix "banner.title_line_2")}}</em>
           </h1>
           <p class="tavern-banner__body">

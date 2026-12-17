@@ -1,16 +1,82 @@
+// Two presentations of the same notice:
+//   1. Discourse's built-in welcome banner, dressed by the theme (.welcome-banner)
+//   2. The theme's own notice, when the built-in banner is off (.tavern-banner)
+:root {
+  --d-welcome-banner-text-alignment: start;
+  --d-welcome-banner-padding-top: var(--space-5);
+  --d-welcome-banner-padding-bottom: var(--space-6);
+  --d-welcome-banner-title-margin-bottom: var(--space-1);
+}
+
+@mixin tavern-thick-thin-rule {
+  border-bottom: 3px solid var(--t-Tavern1776-color-border-strong);
+  box-shadow:
+    0 3px 0 var(--secondary),
+    0 4px 0 var(--t-Tavern1776-color-border-strong);
+}
+
+// 1. Built-in welcome banner
+.welcome-banner {
+  margin-bottom: var(--space-5);
+
+  &__wrap {
+    @include tavern-thick-thin-rule;
+  }
+
+  &__title {
+    margin-inline: 0;
+  }
+
+  &__wrap .search-menu {
+    margin-inline: 0;
+  }
+
+  // Room for the sign, which sits at the end of the banner
+  &:has(.tavern-banner-sign) &__wrap {
+    min-height: 168px;
+    padding-inline-end: 176px;
+  }
+}
+
+.tavern-motto {
+  margin: 0 0 var(--space-4);
+  font-size: var(--font-up-1);
+  line-height: 1.4;
+
+  &__kicker {
+    font-family: var(--t-Tavern1776-font-family-smallcaps);
+    letter-spacing: 0.14em;
+    color: var(--tertiary);
+    margin-inline-end: var(--space-2);
+  }
+
+  &__text {
+    font-family: var(--heading-font-family);
+    font-size: var(--font-up-1);
+  }
+}
+
+.tavern-banner-sign {
+  position: absolute;
+  inset-inline-end: var(--space-4);
+  top: 50%;
+  transform: translateY(-50%);
+
+  .tavern-sign {
+    width: 128px;
+  }
+}
+
+// 2. The theme's own notice
 .tavern-banner {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: var(--space-8);
   align-items: center;
-  padding-block: var(--space-6) var(--space-6);
-  margin-bottom: var(--space-4);
+  padding-block: var(--space-4) var(--space-5);
+  margin-bottom: var(--space-5);
 
-  // Thick-thin rule below the notice
-  border-bottom: 3px solid var(--t-Tavern1776-color-border-strong);
-  box-shadow:
-    0 3px 0 var(--secondary),
-    0 4px 0 var(--t-Tavern1776-color-border-strong);
+  @include tavern-thick-thin-rule;
 
   &__kicker {
     font-family: var(--t-Tavern1776-font-family-smallcaps);
@@ -20,23 +86,28 @@
   }
 
   &__title {
-    font-size: var(--font-up-6);
-    line-height: 1.02;
-    margin: var(--space-2) 0 var(--space-3);
+    font-size: var(--font-up-5);
+    line-height: 1.08;
+    margin: var(--space-1) 0 var(--space-2);
   }
 
   &__body {
-    font-size: var(--font-up-1);
+    font-size: var(--font-0);
     line-height: 1.6;
-    max-width: 34em;
+    max-width: 40em;
     margin: 0;
   }
 
   &__sign {
-    padding-inline-end: var(--space-6);
+    padding-inline-end: var(--space-4);
+
+    .tavern-sign {
+      width: 128px;
+    }
   }
 }
 
+// The sign itself
 .tavern-sign {
   display: block;
   width: 196px;
@@ -80,16 +151,20 @@
 }
 
 @media (width <= 768px) {
+  .welcome-banner:has(.tavern-banner-sign) .welcome-banner__wrap {
+    min-height: 0;
+    padding-inline-end: var(--d-welcome-banner-padding-right);
+  }
+
+  .tavern-banner-sign {
+    display: none;
+  }
+
   .tavern-banner {
     grid-template-columns: 1fr;
-    text-align: center;
 
     &__title {
-      font-size: var(--font-up-4);
-    }
-
-    &__body {
-      margin-inline: auto;
+      font-size: var(--font-up-3);
     }
 
     &__sign {

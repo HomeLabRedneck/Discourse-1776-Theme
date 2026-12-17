@@ -2,8 +2,8 @@ en:
   theme_metadata:
     description: "A 1776 tavern for Discourse: a painted signboard header, plaster by day, oak by candlelight, and a ledger-ruled topic list. Set in Caslon and the Fell types."
     settings:
-      show_welcome_banner: "Show the welcome notice above the topic list on the homepage."
-      show_hanging_sign: "Show the hanging tavern sign in the welcome notice (hidden on narrow screens)."
+      show_welcome_banner: "Show the tavern notice. With Discourse's welcome banner enabled, this adds the motto line to that banner. With it disabled, the theme shows its own notice above the navigation on the homepage."
+      show_hanging_sign: "Show the hanging tavern sign in the welcome banner or notice (hidden on narrow screens)."
       drop_caps: "Start the first post of each topic with a drop cap."
       wood_grain: "Show plank seams and a candle glow behind the page in the dark colour scheme."
   banner:
