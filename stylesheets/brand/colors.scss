@@ -5,25 +5,25 @@
   --t-Tavern1776-color-text-accent-inverse: light-dark(#dcbf7a, #d9b46a);
 
   // Ink rules by day, brass rules by candlelight
-  --t-Tavern1776-color-border-strong: light-dark(#231a12, #a98548);
+  --t-Tavern1776-color-border-strong: light-dark(#231a12, #b9954f);
 
   // The ledger's ruled columns
   --t-Tavern1776-color-border-accent-subtle: light-dark(
     rgb(125 42 34 / 38%),
-    rgb(169 133 72 / 35%)
+    rgb(185 149 79 / 40%)
   );
 
   // Sidebar wainscot
-  --t-Tavern1776-color-background-sunken: light-dark(#e8dcc0, #100d0a);
+  --t-Tavern1776-color-background-sunken: light-dark(#e8dcc0, #1a1510);
 
   // Inputs
-  --t-Tavern1776-color-background-raised: light-dark(#f9f3e3, #1b1510);
+  --t-Tavern1776-color-background-raised: light-dark(#f9f3e3, #2a2219);
 
   // Lower edge of the signboard
-  --t-Tavern1776-header-color-border: light-dark(#172b27, #0f1d19);
+  --t-Tavern1776-header-color-border: light-dark(#172b27, #132621);
 
   // Primary button: oxblood in both schemes
-  --t-Tavern1776-button-color-background-accent: light-dark(#7d2a22, #8f3329);
+  --t-Tavern1776-button-color-background-accent: light-dark(#7d2a22, #9a3a2f);
   --t-Tavern1776-button-color-background-accent-hovered: light-dark(
     #692119,
     #a23c31
@@ -36,10 +36,10 @@
   // Oak boards: only visible in the dark scheme
   --t-Tavern1776-wall-color-border-subtle: light-dark(
     transparent,
-    rgb(0 0 0 / 26%)
+    rgb(0 0 0 / 18%)
   );
   --t-Tavern1776-wall-color-background-accent-subtle: light-dark(
     rgb(255 250 235 / 55%),
-    rgb(217 180 106 / 12%)
+    rgb(217 180 106 / 10%)
   );
 }

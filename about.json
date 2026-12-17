@@ -4,7 +4,7 @@
   "authors": "HomeLabRedneck",
   "about_url": null,
   "license_url": null,
-  "theme_version": "0.4.2",
+  "theme_version": "0.4.3",
   "minimum_discourse_version": null,
   "maximum_discourse_version": null,
   "assets": {
@@ -34,15 +34,15 @@
       "love": "7d2a22"
     },
     "Tavern 1776 Dark": {
-      "primary": "e7dcc6",
-      "secondary": "15110d",
-      "tertiary": "e0b566",
+      "primary": "f0e6d2",
+      "secondary": "221b15",
+      "tertiary": "e6bd70",
       "quaternary": "c99a3e",
-      "header_background": "1b312b",
-      "header_primary": "eadcb8",
-      "highlight": "a98548",
-      "hover": "1d1711",
-      "selected": "2a2118",
+      "header_background": "213a34",
+      "header_primary": "f1e6c6",
+      "highlight": "b9954f",
+      "hover": "2c241c",
+      "selected": "3a2f24",
       "danger": "d0675b",
       "success": "5f9a84",
       "love": "c8584c"
