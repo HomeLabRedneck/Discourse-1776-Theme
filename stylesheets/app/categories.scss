@@ -1,26 +1,141 @@
-// Category boxes as ledger entries: an ink rule across the top of each,
-// no coloured side bar (the category colour stays on the badge square).
+// The Categories page as "The Rooms of the House": category boxes become
+// numbered ledger entries in even columns, each under an ink rule.
+// Written for the "boxes" category page styles.
 :root {
   --d-category-box-background-color: transparent;
   --d-category-border-accent-width: 0;
   --d-category-border-box-width: 0;
-  --category-boxes-title-font-size: var(--font-up-2);
+  --d-category-boxes-gap: 0 var(--space-10);
+  --category-boxes-title-font-size: var(--font-up-4);
+  --category-boxes-text-alignment: start;
+  --category-boxes-description-text-color: var(--primary-high);
+
+  // Width of the roman numeral column; text below the name aligns to it
+  --t-Tavern1776-rooms-size-indent: 2.9rem;
 }
 
-.category-boxes {
-  .category-box-inner {
-    border-top: 2px solid var(--t-Tavern1776-color-border-strong);
-    border-radius: 0;
+.tavern-rooms-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+  margin: var(--space-2) 0 var(--space-4);
+
+  &__title {
+    font-size: var(--font-up-5);
+    line-height: 1;
+    margin: 0;
   }
 
-  // Let long category names wrap instead of truncating
+  &__subtitle {
+    font-style: italic;
+    color: var(--primary-high);
+  }
+}
+
+section.category-boxes {
+  counter-reset: tavern-room;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 2px solid var(--t-Tavern1776-color-border-strong);
+
+  @media (width >= 1800px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  @media (width <= 1100px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (width <= 700px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  // No coloured side bar or box outline; one ink rule across the top.
+  // Forced, because core draws these borders directly on some versions.
+  .category-box {
+    counter-increment: tavern-room;
+    border: 0 !important;
+    border-top: 2px solid var(--t-Tavern1776-color-border-strong) !important;
+    border-radius: 0;
+    background: transparent;
+
+    &:hover {
+      background: color-mix(in srgb, var(--primary) 5%, transparent);
+    }
+  }
+
+  .category-box-inner {
+    border: 0 !important;
+    border-radius: 0;
+    padding: var(--space-3) var(--space-2) var(--space-6);
+  }
+
+  // Name row: roman numeral, then the category's own mark and name
   .category-box-heading {
-    .badge-category__wrapper,
+    margin-bottom: var(--space-1);
+
+    h3 {
+      display: flex;
+      align-items: baseline;
+      overflow: visible;
+      font-weight: 400;
+
+      &::before {
+        content: counter(tavern-room, upper-roman) ".";
+        flex: 0 0 var(--t-Tavern1776-rooms-size-indent);
+        font-family: var(--heading-font-family);
+        font-size: 0.8em;
+        color: var(--tertiary);
+      }
+    }
+
+    .badge-category__wrapper {
+      font-size: 1em;
+      white-space: normal;
+      overflow: visible;
+    }
+
     .badge-category,
     .badge-category__name {
       white-space: normal;
       overflow: visible;
       text-overflow: clip;
     }
+
+    .badge-category__name {
+      font-family: var(--heading-font-family);
+      letter-spacing: 0;
+      color: var(--primary);
+      line-height: 1.12;
+    }
+  }
+
+  // Lock after the name, small and quiet, instead of before it
+  .badge-category {
+    .badge-category__name {
+      order: 1;
+    }
+
+    .d-icon-lock {
+      order: 2;
+      width: 0.6em;
+      height: 0.6em;
+      color: var(--primary-medium);
+    }
+  }
+
+  .description {
+    margin: 0 0 0 var(--t-Tavern1776-rooms-size-indent);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .subcategories {
+    margin: var(--space-3) 0 0 var(--t-Tavern1776-rooms-size-indent);
+    gap: 0.3em 1em;
+  }
+
+  @media (width <= 700px) {
+    --t-Tavern1776-rooms-size-indent: 2.4rem;
   }
 }

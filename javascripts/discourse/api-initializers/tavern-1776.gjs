@@ -3,6 +3,7 @@ import TavernBanner from "../components/tavern-banner.gjs";
 import TavernBannerSign from "../components/tavern-banner-sign.gjs";
 import TavernLogo from "../components/tavern-logo.gjs";
 import TavernMotto from "../components/tavern-motto.gjs";
+import TavernRoomsHeading from "../components/tavern-rooms-heading.gjs";
 
 export default apiInitializer((api) => {
   // Header: the star-ring mark and gilt title in place of the site logo.
@@ -16,4 +17,7 @@ export default apiInitializer((api) => {
 
   // With it off: the theme's own notice, above the navigation row.
   api.renderInOutlet("discovery-list-controls-above", TavernBanner);
+
+  // Categories page: "The Rooms of the House" heading above the list.
+  api.renderInOutlet("above-discovery-categories", TavernRoomsHeading);
 });

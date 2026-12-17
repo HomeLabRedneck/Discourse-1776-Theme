@@ -7,9 +7,9 @@ A Discourse theme that turns the forum into a colonial tavern.
 - **Topic list:** the house ledger. Ruled top and bottom, with a column line before each figure.
 - **Type:** IM Fell English for headings and small caps, Libre Caslon Text for body. No sans-serif.
 - **Welcome banner:** Discourse's own welcome banner and search, with its headline replaced by the notice "Hang up your Hat, and speak freely" and a hanging tavern sign drawn in SVG.
-- **Categories page:** boxes as ledger entries, each under an ink rule.
+- **Categories page:** "The Rooms of the House". Category boxes become numbered ledger entries in even columns, each under an ink rule, with subcategories as a small-caps run.
 
-Status: **0.3.0.** CI passes (lint, type check, Discourse's core-features system spec). See [Known gaps](#known-gaps).
+Status: **0.4.0.** CI passes (lint, type check, Discourse's core-features system spec). See [Known gaps](#known-gaps).
 
 ## Install
 
@@ -26,6 +26,7 @@ The fonts are `.woff2` theme assets. The site setting `theme authorized extensio
 |---|---|---|
 | `use_tavern_logo` | on | Header shows the star-ring mark, the site title in gilt and a tagline, in place of the site logo |
 | `full_width` | on | Page uses the full browser width, with the sidebar against the left edge |
+| `show_rooms_heading` | on | "The Rooms of the House" heading above the list on the Categories page |
 | `show_welcome_banner` | on | The tavern notice. With Discourse's `enable welcome banner` site setting on, it replaces that banner's headline and keeps its search; with it off, the theme shows its own notice above the navigation on the default homepage |
 | `show_hanging_sign` | on | Hanging sign in the banner or notice (always hidden at 768px wide and below) |
 | `drop_caps` | on | Drop cap on the first paragraph of a topic's first post |

@@ -2,6 +2,7 @@ en:
   theme_metadata:
     description: "A 1776 tavern for Discourse: a painted signboard header, plaster by day, oak by candlelight, and a ledger-ruled topic list. Set in Caslon and the Fell types."
     settings:
+      show_rooms_heading: "Show the \"Rooms of the House\" heading above the list on the Categories page."
       use_tavern_logo: "Replace the site logo in the header with the star-ring mark, the site title in gilt lettering and a tagline. Turn off to use the logo from your site settings."
       full_width: "Let the page use the full width of the browser, with the sidebar against the left edge."
       show_welcome_banner: "Show the tavern notice. With Discourse's welcome banner enabled, the notice replaces that banner's headline and keeps its search. With it disabled, the theme shows its own notice above the navigation on the homepage."
@@ -10,6 +11,9 @@ en:
       wood_grain: "Show plank seams and a candle glow behind the page in the dark colour scheme."
   header:
     tagline: "Est. MDCCXCI · Free Speech Served Daily"
+  rooms:
+    title: "The Rooms of the House"
+    subtitle: "Choose where to gather."
   banner:
     kicker: "Publick Notice"
     title_line_1: "Hang up your Hat,"

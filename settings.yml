@@ -16,3 +16,6 @@ drop_caps:
 wood_grain:
   default: true
   type: bool
+show_rooms_heading:
+  default: true
+  type: bool
