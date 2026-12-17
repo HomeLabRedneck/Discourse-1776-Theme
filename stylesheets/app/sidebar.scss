@@ -5,6 +5,36 @@
   --d-sidebar-header-icon-color: var(--tertiary);
   --d-sidebar-header-font-weight: 400;
   --d-sidebar-header-text-transform: none;
+
+  // Rows darken slightly on hover and when active, in either scheme
+  --d-sidebar-highlight-background: color-mix(
+    in srgb,
+    var(--primary) 6%,
+    transparent
+  );
+  --d-sidebar-active-background: color-mix(
+    in srgb,
+    var(--primary) 11%,
+    transparent
+  );
+}
+
+// The admin sidebar sets its own colours in core; bring it back to the
+// theme's panel so it matches the forum sidebar. (Admin fonts are left alone.)
+:root .admin-area .sidebar-wrapper .admin-panel {
+  --d-sidebar-admin-background: var(--t-Tavern1776-color-background-sunken);
+  --d-sidebar-highlight-background: color-mix(
+    in srgb,
+    var(--primary) 6%,
+    transparent
+  );
+  --d-sidebar-active-background: color-mix(
+    in srgb,
+    var(--primary) 11%,
+    transparent
+  );
+  --d-sidebar-link-color: var(--primary);
+  --scrollbarThumbBg: var(--primary-low);
 }
 
 // Section headings in true small caps. Core sizes the header row in rem, so
