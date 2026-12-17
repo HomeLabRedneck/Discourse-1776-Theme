@@ -19,36 +19,29 @@
   );
 }
 
-// The admin sidebar sets its own colours in core; bring it back to the
-// theme's panel so it matches the forum sidebar. (Admin fonts are left alone.)
-:root .admin-area .sidebar-wrapper .admin-panel {
-  --d-sidebar-admin-background: var(--t-Tavern1776-color-background-sunken);
+// The admin sidebar sets its own colours in core's admin stylesheet, which
+// loads with enough weight to beat a normal theme rule, so these are forced.
+// (Admin fonts are left alone.)
+.admin-area .sidebar-wrapper .admin-panel,
+.admin-area .sidebar-wrapper .admin-panel.admin-panel {
+  --d-sidebar-admin-background: var(
+    --t-Tavern1776-color-background-sunken
+  ) !important;
   --d-sidebar-highlight-background: color-mix(
     in srgb,
     var(--primary) 6%,
     transparent
-  );
+  ) !important;
   --d-sidebar-active-background: color-mix(
     in srgb,
     var(--primary) 11%,
     transparent
-  );
-  --d-sidebar-link-color: var(--primary);
-  --scrollbarThumbBg: var(--primary-low);
+  ) !important;
+  --d-sidebar-link-color: var(--primary) !important;
+  --scrollbarThumbBg: var(--primary-low) !important;
+  background-color: var(--t-Tavern1776-color-background-sunken) !important;
 }
 
-// Section headings in true small caps. Core sizes the header row in rem, so
-// the size is set on the row, not on the text inside it.
-.sidebar-section-header {
-  font-family: var(--t-Tavern1776-font-family-smallcaps);
-  font-size: 1.05rem;
-  letter-spacing: 0.08em;
-}
-
-.sidebar-section-link {
-  font-size: var(--font-down-1-rem);
-}
-
-.sidebar-section-link.active {
-  box-shadow: inset 3px 0 0 var(--t-Tavern1776-button-color-background-accent);
+.admin-area .sidebar-wrapper {
+  background-color: var(--t-Tavern1776-color-background-sunken) !important;
 }
