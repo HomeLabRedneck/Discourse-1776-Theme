@@ -25,15 +25,21 @@
   }
 }
 
-// The theme's logo (setting: use_tavern_logo)
+// The theme's logo (setting: use_tavern_logo).
+// Sized in the header's own em so it scales with the header, and kept small
+// enough to leave equal space above the title and below the tagline inside
+// the gilt frame. The frame sits 5px from the top and 8px from the bottom, so
+// its centre is 1.5px above the header's; the bottom margin lifts the logo to
+// match.
 .tavern-logo {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: 0.7em;
+  margin-bottom: 3px;
 
   &__mark {
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 2.1em;
+    height: 2.1em;
     flex: 0 0 auto;
 
     circle {
@@ -55,17 +61,19 @@
 
   &__name {
     font-family: var(--heading-font-family);
-    font-size: 1.55rem;
+    font-size: 1.3em;
+    line-height: 1;
     color: var(--t-Tavern1776-color-text-accent-inverse);
     white-space: nowrap;
   }
 
   &__tagline {
     font-family: var(--t-Tavern1776-font-family-smallcaps);
-    font-size: 0.8rem;
+    font-size: 0.72em;
+    line-height: 1;
     letter-spacing: 0.12em;
     color: var(--header_primary);
-    margin-top: 0.2rem;
+    margin-top: 0.1em;
     white-space: nowrap;
   }
 }
@@ -76,6 +84,6 @@
   }
 
   .tavern-logo__name {
-    font-size: 1.25rem;
+    font-size: 1.15em;
   }
 }
