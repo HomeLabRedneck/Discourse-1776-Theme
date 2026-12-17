@@ -28,24 +28,35 @@
   }
 }
 
-// The filters are set in plain body type, without a box, so they read as a
-// different kind of control from the tabs.
-.category-breadcrumb .tavern-filter-label {
-  align-items: center;
-  font-family: var(--font-family);
-  font-style: italic;
-  font-size: var(--font-down-1);
-  color: var(--primary-medium);
+// "Categories" appears once: the tab. The category dropdown is hidden until a
+// category is chosen, when it shows that category's name (the sidebar lists
+// categories for picking one).
+.category-breadcrumb
+  li:has(
+    .category-breadcrumb__category-selector .category-drop-header[data-value=""]
+  ) {
+  display: none;
 }
 
-.list-controls .category-breadcrumb .combo-box .combo-box-header {
+// The remaining dropdowns (tags, a chosen category) are set like the tabs.
+.list-controls .category-breadcrumb .select-kit .select-kit-header {
   background: transparent;
   border-color: transparent;
   padding-inline: var(--space-1);
-  font-family: var(--font-family);
-  font-size: var(--font-down-1);
+  font-family: var(--heading-font-family);
+  font-style: italic;
+  font-size: inherit;
   letter-spacing: 0;
-  color: var(--primary-high);
+  color: var(--primary);
+
+  .selected-name,
+  .name,
+  .badge-category__wrapper,
+  .badge-category__name {
+    font-family: inherit;
+    font-size: inherit;
+    letter-spacing: 0;
+  }
 
   &:hover,
   &:focus {

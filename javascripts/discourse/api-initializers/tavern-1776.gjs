@@ -1,7 +1,6 @@
 import { apiInitializer } from "discourse/lib/api";
 import TavernBanner from "../components/tavern-banner.gjs";
 import TavernBannerSign from "../components/tavern-banner-sign.gjs";
-import TavernFilterLabel from "../components/tavern-filter-label.gjs";
 import TavernLogo from "../components/tavern-logo.gjs";
 import TavernMotto from "../components/tavern-motto.gjs";
 
@@ -17,7 +16,4 @@ export default apiInitializer((api) => {
 
   // With it off: the theme's own notice, above the navigation row.
   api.renderInOutlet("discovery-list-controls-above", TavernBanner);
-
-  // Label the category and tag dropdowns as filters.
-  api.renderInOutlet("bread-crumbs-left", TavernFilterLabel);
 });

@@ -10,8 +10,6 @@ en:
       wood_grain: "Show plank seams and a candle glow behind the page in the dark colour scheme."
   header:
     tagline: "Est. MDCCXCI · Free Speech Served Daily"
-  navigation:
-    filter_by: "Filter by"
   banner:
     kicker: "Publick Notice"
     title_line_1: "Hang up your Hat,"
