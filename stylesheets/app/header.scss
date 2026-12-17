@@ -24,3 +24,58 @@
     }
   }
 }
+
+// The theme's logo (setting: use_tavern_logo)
+.tavern-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+
+  &__mark {
+    width: 2.25rem;
+    height: 2.25rem;
+    flex: 0 0 auto;
+
+    circle {
+      fill: none;
+      stroke: var(--t-Tavern1776-color-text-accent-inverse);
+      stroke-width: 1;
+    }
+
+    polygon {
+      fill: var(--t-Tavern1776-color-text-accent-inverse);
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  &__name {
+    font-family: var(--heading-font-family);
+    font-size: 1.55rem;
+    color: var(--t-Tavern1776-color-text-accent-inverse);
+    white-space: nowrap;
+  }
+
+  &__tagline {
+    font-family: var(--t-Tavern1776-font-family-smallcaps);
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--header_primary);
+    margin-top: 0.2rem;
+    white-space: nowrap;
+  }
+}
+
+@media (width <= 768px) {
+  .tavern-logo__tagline {
+    display: none;
+  }
+
+  .tavern-logo__name {
+    font-size: 1.25rem;
+  }
+}

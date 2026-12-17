@@ -1,3 +1,9 @@
+use_tavern_logo:
+  default: true
+  type: bool
+full_width:
+  default: true
+  type: bool
 show_welcome_banner:
   default: true
   type: bool

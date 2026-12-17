@@ -1,17 +1,21 @@
 import { i18n } from "discourse-i18n";
 
-// One line under the headline of Discourse's built-in welcome banner.
+// The notice text, rendered inside Discourse's built-in welcome banner in
+// place of its "Welcome back…" headline (which the theme hides).
 const TavernMotto = <template>
   {{#if settings.show_welcome_banner}}
-    <p class="tavern-motto">
-      <span class="tavern-motto__kicker">
+    <div class="tavern-motto">
+      <div class="tavern-motto__kicker">
         <span aria-hidden="true">☞ </span>{{i18n (themePrefix "banner.kicker")}}
-      </span>
-      <em class="tavern-motto__text">
-        {{i18n (themePrefix "banner.title_line_1")}}
-        {{i18n (themePrefix "banner.title_line_2")}}
-      </em>
-    </p>
+      </div>
+      <h1 class="tavern-motto__title">
+        {{i18n (themePrefix "banner.title_line_1")}}<br />
+        <em>{{i18n (themePrefix "banner.title_line_2")}}</em>
+      </h1>
+      <p class="tavern-motto__body">
+        {{i18n (themePrefix "banner.body")}}
+      </p>
+    </div>
   {{/if}}
 </template>;
 

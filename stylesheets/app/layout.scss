@@ -1,0 +1,20 @@
+// Full-width layout: the sidebar sits against the left edge of the browser and
+// the content runs to the right edge, instead of core's centred column.
+@if $full_width == "true" {
+  .wrap,
+  body.has-sidebar-page .wrap {
+    max-width: none;
+  }
+
+  body.has-sidebar-page #main-outlet-wrapper {
+    padding-inline: 0 var(--space-6);
+  }
+
+  // Core offsets the composer assuming a centred page; pin it beside the sidebar.
+  @media screen and (width >= 1390px) {
+    body.has-sidebar-page #reply-control:not(.fullscreen).hide-preview {
+      left: 0;
+      margin-left: calc(var(--d-sidebar-width) + var(--layout-gap));
+    }
+  }
+}

@@ -7,3 +7,32 @@
     font-style: normal;
   }
 }
+
+// One row, in reading order: the list tabs first, then the category and tag
+// filters as quiet controls, then the action buttons at the far end.
+.navigation-container {
+  align-items: center;
+
+  #navigation-bar {
+    order: 1;
+    margin-right: var(--space-4);
+  }
+
+  .category-breadcrumb {
+    order: 2;
+    margin-right: auto;
+  }
+
+  .navigation-controls {
+    order: 3;
+  }
+}
+
+.list-controls .category-breadcrumb .combo-box .combo-box-header {
+  background: transparent;
+  border-color: var(--primary-low);
+  font-family: var(--t-Tavern1776-font-family-smallcaps);
+  font-size: var(--font-0);
+  letter-spacing: 0.06em;
+  color: var(--primary-high);
+}

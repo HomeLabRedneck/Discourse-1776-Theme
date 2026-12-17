@@ -1,23 +1,7 @@
 import { i18n } from "discourse-i18n";
+import { starRing } from "../lib/tavern-stars.js";
 
-// A five-pointed star as SVG polygon points.
-function star(cx, cy, radius) {
-  const points = [];
-  for (let i = 0; i < 10; i++) {
-    const angle = -Math.PI / 2 + (i * Math.PI) / 5;
-    const r = i % 2 ? radius * 0.42 : radius;
-    points.push(
-      `${(cx + r * Math.cos(angle)).toFixed(2)},${(cy + r * Math.sin(angle)).toFixed(2)}`
-    );
-  }
-  return points.join(" ");
-}
-
-// Thirteen stars in a ring.
-const STARS = Array.from({ length: 13 }, (_, i) => {
-  const angle = -Math.PI / 2 + (i * 2 * Math.PI) / 13;
-  return star(110 + 27 * Math.cos(angle), 124 + 27 * Math.sin(angle), 5.4);
-});
+const STARS = starRing(110, 124, 27, 5.4);
 
 const TavernSign = <template>
   <svg

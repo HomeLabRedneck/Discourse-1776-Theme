@@ -15,7 +15,13 @@
     0 4px 0 var(--t-Tavern1776-color-border-strong);
 }
 
-// 1. Built-in welcome banner
+// 1. Built-in welcome banner. The theme's notice replaces core's headline.
+@if $show_welcome_banner == "true" {
+  .welcome-banner__title {
+    display: none;
+  }
+}
+
 .welcome-banner {
   margin-bottom: var(--space-5);
 
@@ -23,47 +29,50 @@
     @include tavern-thick-thin-rule;
   }
 
-  &__title {
-    margin-inline: 0;
-  }
-
   &__wrap .search-menu {
     margin-inline: 0;
+    max-width: 520px;
   }
 
   // Room for the sign, which sits at the end of the banner
   &:has(.tavern-banner-sign) &__wrap {
-    min-height: 168px;
-    padding-inline-end: 176px;
+    min-height: 236px;
+    padding-inline-end: 232px;
   }
 }
 
 .tavern-motto {
-  margin: 0 0 var(--space-4);
-  font-size: var(--font-up-1);
-  line-height: 1.4;
+  margin-bottom: var(--space-5);
 
   &__kicker {
     font-family: var(--t-Tavern1776-font-family-smallcaps);
-    letter-spacing: 0.14em;
+    font-size: var(--font-up-1);
+    letter-spacing: 0.16em;
     color: var(--tertiary);
-    margin-inline-end: var(--space-2);
   }
 
-  &__text {
-    font-family: var(--heading-font-family);
+  &__title {
+    font-size: var(--font-up-6);
+    line-height: 1.04;
+    margin: var(--space-2) 0 var(--space-3);
+  }
+
+  &__body {
     font-size: var(--font-up-1);
+    line-height: 1.6;
+    max-width: 34em;
+    margin: 0;
   }
 }
 
 .tavern-banner-sign {
   position: absolute;
-  inset-inline-end: var(--space-4);
+  inset-inline-end: var(--space-6);
   top: 50%;
   transform: translateY(-50%);
 
   .tavern-sign {
-    width: 128px;
+    width: 172px;
   }
 }
 

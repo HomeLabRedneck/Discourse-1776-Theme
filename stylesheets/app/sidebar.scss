@@ -1,9 +1,22 @@
-.sidebar-section-header-text {
+:root {
+  --d-sidebar-link-color: var(--primary);
+  --d-sidebar-link-icon-color: var(--primary-medium);
+  --d-sidebar-header-color: var(--tertiary);
+  --d-sidebar-header-icon-color: var(--tertiary);
+  --d-sidebar-header-font-weight: 400;
+  --d-sidebar-header-text-transform: none;
+}
+
+// Section headings in true small caps. Core sizes the header row in rem, so
+// the size is set on the row, not on the text inside it.
+.sidebar-section-header {
   font-family: var(--t-Tavern1776-font-family-smallcaps);
-  font-size: var(--font-up-1);
-  font-weight: 400;
+  font-size: 1.05rem;
   letter-spacing: 0.08em;
-  text-transform: none;
+}
+
+.sidebar-section-link {
+  font-size: var(--font-down-1-rem);
 }
 
 .sidebar-section-link.active {
