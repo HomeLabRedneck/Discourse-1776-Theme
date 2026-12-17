@@ -10,7 +10,7 @@ const TavernSign = <template>
     role="img"
     viewBox="0 0 220 264"
   >
-    <g class="tavern-sign__iron">
+    <g class="tavern-sign__iron" transform="translate(220 0) scale(-1 1)">
       <path d="M8 22 H212" stroke-width="5" />
       <path d="M8 8 V78" stroke-width="5" />
       <path d="M10 70 Q14 26 64 24" stroke-width="3" />
