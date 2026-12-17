@@ -1,0 +1,10 @@
+.sidebar-section-header-text {
+  font-family: var(--t-Tavern1776-font-family-smallcaps);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: none;
+}
+
+.sidebar-section-link.active {
+  box-shadow: inset 3px 0 0 var(--t-Tavern1776-button-color-background-accent);
+}

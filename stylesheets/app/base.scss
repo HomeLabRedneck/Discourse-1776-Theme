@@ -1,0 +1,23 @@
+// The wall: plaster by day; oak boards and a candle glow by night.
+// Gradients are built from light-dark() colours, so one rule serves both.
+@if $wood_grain == "true" {
+  body {
+    background-image:
+      radial-gradient(
+        ellipse 900px 560px at 50% 0%,
+        var(--t-Tavern1776-wall-color-background-accent-subtle),
+        transparent 70%
+      ),
+      repeating-linear-gradient(
+        90deg,
+        var(--t-Tavern1776-wall-color-border-subtle) 0 1px,
+        transparent 1px 184px
+      );
+    background-attachment: fixed;
+  }
+}
+
+::selection {
+  background: var(--highlight);
+  color: var(--primary);
+}

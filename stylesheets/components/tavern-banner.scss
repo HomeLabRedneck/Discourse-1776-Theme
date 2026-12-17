@@ -1,0 +1,99 @@
+.tavern-banner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-8);
+  align-items: center;
+  padding-block: var(--space-6) var(--space-6);
+  margin-bottom: var(--space-4);
+
+  // Thick-thin rule below the notice
+  border-bottom: 3px solid var(--t-Tavern1776-color-border-strong);
+  box-shadow:
+    0 3px 0 var(--secondary),
+    0 4px 0 var(--t-Tavern1776-color-border-strong);
+
+  &__kicker {
+    font-family: var(--t-Tavern1776-font-family-smallcaps);
+    font-size: var(--font-up-1);
+    letter-spacing: 0.16em;
+    color: var(--tertiary);
+  }
+
+  &__title {
+    font-size: var(--font-up-6);
+    line-height: 1.02;
+    margin: var(--space-2) 0 var(--space-3);
+  }
+
+  &__body {
+    font-size: var(--font-up-1);
+    line-height: 1.6;
+    max-width: 34em;
+    margin: 0;
+  }
+
+  &__sign {
+    padding-inline-end: var(--space-6);
+  }
+}
+
+.tavern-sign {
+  display: block;
+  width: 196px;
+  height: auto;
+
+  &__iron {
+    fill: none;
+    stroke: var(--t-Tavern1776-sign-color-border);
+    stroke-linecap: round;
+  }
+
+  &__board {
+    fill: var(--header_background);
+    stroke: var(--t-Tavern1776-header-color-border);
+    stroke-width: 2;
+  }
+
+  &__inset {
+    fill: none;
+    stroke: var(--t-Tavern1776-color-text-accent-inverse);
+    stroke-width: 1.5;
+  }
+
+  &__star,
+  &__name {
+    fill: var(--t-Tavern1776-color-text-accent-inverse);
+  }
+
+  &__name {
+    font-family: var(--heading-font-family);
+    font-size: 25px;
+    letter-spacing: 3px;
+  }
+
+  &__tagline {
+    fill: var(--header_primary);
+    font-family: var(--heading-font-family);
+    font-style: italic;
+    font-size: 11.5px;
+  }
+}
+
+@media (width <= 768px) {
+  .tavern-banner {
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    &__title {
+      font-size: var(--font-up-4);
+    }
+
+    &__body {
+      margin-inline: auto;
+    }
+
+    &__sign {
+      display: none;
+    }
+  }
+}

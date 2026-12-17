@@ -1,0 +1,12 @@
+show_welcome_banner:
+  default: true
+  type: bool
+show_hanging_sign:
+  default: true
+  type: bool
+drop_caps:
+  default: true
+  type: bool
+wood_grain:
+  default: true
+  type: bool

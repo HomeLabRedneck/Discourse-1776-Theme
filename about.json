@@ -1,0 +1,51 @@
+{
+  "name": "Tavern 1776",
+  "component": false,
+  "authors": "HomeLabRedneck",
+  "about_url": null,
+  "license_url": null,
+  "theme_version": "0.1.0",
+  "minimum_discourse_version": null,
+  "maximum_discourse_version": null,
+  "assets": {
+    "fell_regular": "assets/fonts/im-fell-english-latin-400-normal.woff2",
+    "fell_italic": "assets/fonts/im-fell-english-latin-400-italic.woff2",
+    "fell_sc": "assets/fonts/im-fell-english-sc-latin-400-normal.woff2",
+    "caslon_regular": "assets/fonts/libre-caslon-text-latin-400-normal.woff2",
+    "caslon_italic": "assets/fonts/libre-caslon-text-latin-400-italic.woff2",
+    "caslon_bold": "assets/fonts/libre-caslon-text-latin-700-normal.woff2"
+  },
+  "modifiers": {
+    "serialize_topic_excerpts": true
+  },
+  "color_schemes": {
+    "Tavern 1776 Light": {
+      "primary": "231a12",
+      "secondary": "f1e8d2",
+      "tertiary": "7d2a22",
+      "quaternary": "8a5f14",
+      "header_background": "24403a",
+      "header_primary": "f1e6c6",
+      "highlight": "e3c878",
+      "hover": "e8dcc0",
+      "selected": "dfd1b0",
+      "danger": "9c2f24",
+      "success": "2f5a4a",
+      "love": "7d2a22"
+    },
+    "Tavern 1776 Dark": {
+      "primary": "e7dcc6",
+      "secondary": "15110d",
+      "tertiary": "e0b566",
+      "quaternary": "c99a3e",
+      "header_background": "1b312b",
+      "header_primary": "eadcb8",
+      "highlight": "a98548",
+      "hover": "1d1711",
+      "selected": "2a2118",
+      "danger": "d0675b",
+      "success": "5f9a84",
+      "love": "c8584c"
+    }
+  }
+}

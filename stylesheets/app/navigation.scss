@@ -1,0 +1,9 @@
+// Latest / New / Unread / Top: italic at rest, upright when chosen.
+.nav-pills > li > a {
+  font-family: var(--heading-font-family);
+  font-style: italic;
+
+  &.active {
+    font-style: normal;
+  }
+}

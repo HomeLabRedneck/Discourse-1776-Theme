@@ -1,0 +1,29 @@
+// The house ledger: a ruled sheet with a column line before each figure.
+.topic-list {
+  border-top: 2px solid var(--t-Tavern1776-color-border-strong);
+  border-bottom: 1px solid var(--t-Tavern1776-color-border-strong);
+
+  .topic-list-header th {
+    font-family: var(--t-Tavern1776-font-family-smallcaps);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid var(--t-Tavern1776-color-border-strong);
+  }
+
+  .topic-list-item {
+    border-bottom: 1px solid var(--primary-low);
+  }
+
+  .topic-list-header th.num,
+  .topic-list-data.num {
+    border-inline-start: 1px solid
+      var(--t-Tavern1776-color-border-accent-subtle);
+  }
+
+  // Miniature-portrait ring around poster avatars
+  .posters img.avatar {
+    box-shadow:
+      0 0 0 1.5px var(--secondary),
+      0 0 0 2.5px var(--primary-medium);
+  }
+}

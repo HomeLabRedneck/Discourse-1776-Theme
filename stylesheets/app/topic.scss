@@ -1,0 +1,22 @@
+// The post stream: a larger, looser text block for long reading.
+.cooked {
+  font-size: var(--font-up-1);
+  line-height: 1.68;
+}
+
+.topic-avatar img.avatar {
+  box-shadow:
+    0 0 0 1.5px var(--secondary),
+    0 0 0 2.5px var(--primary-medium);
+}
+
+@if $drop_caps == "true" {
+  .post-stream > [data-post-number="1"] .cooked > p:first-child::first-letter {
+    float: left;
+    font-family: var(--heading-font-family);
+    font-size: 3.6em;
+    line-height: 0.84;
+    padding: 0.08em 0.12em 0 0;
+    color: var(--tertiary);
+  }
+}

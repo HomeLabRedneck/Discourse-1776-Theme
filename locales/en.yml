@@ -1,0 +1,18 @@
+en:
+  theme_metadata:
+    description: "A 1776 tavern for Discourse: a painted signboard header, plaster by day, oak by candlelight, and a ledger-ruled topic list. Set in Caslon and the Fell types."
+    settings:
+      show_welcome_banner: "Show the welcome notice above the topic list on the homepage."
+      show_hanging_sign: "Show the hanging tavern sign in the welcome notice (hidden on narrow screens)."
+      drop_caps: "Start the first post of each topic with a drop cap."
+      wood_grain: "Show plank seams and a candle glow behind the page in the dark colour scheme."
+  banner:
+    kicker: "Publick Notice"
+    title_line_1: "Hang up your Hat,"
+    title_line_2: "and speak freely."
+    body: "A publick house for honest argument: politics, history, trades and the news of the county. Argue the idea, not the man."
+  sign:
+    label: "Hanging tavern sign"
+    line_1: "LIBERTY"
+    line_2: "TAVERN"
+    tagline: "Entertainment for Man & Horse"
