@@ -1,6 +1,7 @@
 import { apiInitializer } from "discourse/lib/api";
 import TavernBanner from "../components/tavern-banner.gjs";
 import TavernBannerSign from "../components/tavern-banner-sign.gjs";
+import TavernFilterLabel from "../components/tavern-filter-label.gjs";
 import TavernLogo from "../components/tavern-logo.gjs";
 import TavernMotto from "../components/tavern-motto.gjs";
 
