@@ -38,6 +38,15 @@
   display: none;
 }
 
+// The tag filter is offered on Latest only.
+.navigation-container:not(
+    :has(#navigation-bar :is(li.nav-item_latest, li.latest).active)
+  )
+  .category-breadcrumb
+  li:has(.tag-drop) {
+  display: none;
+}
+
 // The remaining dropdowns (tags, a chosen category) are set like the tabs.
 .list-controls .category-breadcrumb .select-kit .select-kit-header {
   background: transparent;
