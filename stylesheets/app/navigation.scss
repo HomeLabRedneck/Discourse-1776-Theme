@@ -28,11 +28,27 @@
   }
 }
 
+// The filters are set in plain body type, without a box, so they read as a
+// different kind of control from the tabs.
+.category-breadcrumb .tavern-filter-label {
+  align-items: center;
+  font-family: var(--font-family);
+  font-style: italic;
+  font-size: var(--font-down-1);
+  color: var(--primary-medium);
+}
+
 .list-controls .category-breadcrumb .combo-box .combo-box-header {
   background: transparent;
-  border-color: var(--primary-low);
-  font-family: var(--t-Tavern1776-font-family-smallcaps);
-  font-size: var(--font-0);
-  letter-spacing: 0.06em;
+  border-color: transparent;
+  padding-inline: var(--space-1);
+  font-family: var(--font-family);
+  font-size: var(--font-down-1);
+  letter-spacing: 0;
   color: var(--primary-high);
+
+  &:hover,
+  &:focus {
+    border-color: var(--primary-low);
+  }
 }

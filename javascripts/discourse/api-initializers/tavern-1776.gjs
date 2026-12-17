@@ -16,4 +16,7 @@ export default apiInitializer((api) => {
 
   // With it off: the theme's own notice, above the navigation row.
   api.renderInOutlet("discovery-list-controls-above", TavernBanner);
+
+  // Label the category and tag dropdowns as filters.
+  api.renderInOutlet("bread-crumbs-left", TavernFilterLabel);
 });
